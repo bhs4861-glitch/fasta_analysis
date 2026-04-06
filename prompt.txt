@@ -1,0 +1,2 @@
+Analyze a FASTA file to calculate DNA sequence length and GC content.
+Visualize the GC content using a bar plot using Python and matplotlib.
